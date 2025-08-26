@@ -6,12 +6,19 @@
 	"observability": {
 		"enabled": true,
 	},
-	"compatibility_flags": ["nodejs_compat"],
+	"compatibility_flags": ["nodejs_compat", "nodejs_compat_populate_process_env"],
 	"kv_namespaces": [
 		{
 			"binding": "OCTAPUS_AUTH_CACHE_preview",
 			"id": "5041c775b61e412388def67a3a4f4118",
 			"preview_id": "fddeef657c744d14a72139d73cf025e9",
+		},
+	],
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "octapus",
+			"database_id": "720662bc-df3f-4bd6-8a11-c3c49c950b4a",
 		},
 	],
 }
